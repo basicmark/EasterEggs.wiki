@@ -18,7 +18,7 @@ This sets the chance of the egg dropping the loot when hit, the default is 5 whi
 ### drops
 This defines which items can be dropped and what their drop chance is. The tree structure is % chance followed by a list of items which have that drop chance. When there is a loot drop event the plugin creates a random number between 0 and 99, it then walks the list of drop rates until it find the one the number resides in, if it doesn't find one then it will drop nothing. Assuming a drop rate group was selected it then selects at random one of the items from within that group to drop.
 
-Using the provided default config, if a random number of 55 was generated it would select an item from the 30 group as 55 is more then 50 but less then 80 (50 + 30).
+Using the provided [default config](https://github.com/basicmark/EasterEggs/blob/master/src/main/resources/config.yml), if a random number of 55 was generated it would select an item from the 30 group as 55 is more then 50 but less then 80 (50 + 30).
 
 You must ensure that all the drop rates added together do not exceed 100 as items beyond this will never be selected.
 
