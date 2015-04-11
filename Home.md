@@ -6,6 +6,7 @@ Copy the .jar file into your plugins directory and start your server
 
 ## Commands
 /eastereggs reload :- Reload the configuration file
+
 /eastereggs give :- Give a stack of enderdragon eggs (aka easter eggs)
 
 ## Configuration
