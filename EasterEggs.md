@@ -1,4 +1,3 @@
-# EasterEggs
 A plugin which turns enderdragon eggs into EasterEggs!
 
 ## Installation
